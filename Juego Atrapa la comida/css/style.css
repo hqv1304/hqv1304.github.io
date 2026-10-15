@@ -1,0 +1,85 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #222;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Canvas del juego */
+canvas {
+    display: none;
+    background-image: url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    border: 3px solid #444;
+    border-radius: 8px;
+}
+
+/* Pantalla de inicio */
+#startScreen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../img/fondo.jpg"); 
+    background-size: cover;
+    background-position: center;
+    backdrop-filter: blur(3px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    z-index: 9999;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Título */
+#startScreen h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+    background: rgba(0,0,0,0.6);
+    padding: 10px 25px;
+    border-radius: 10px;
+}
+
+/* Texto del manual */
+#startScreen p {
+    font-size: 22px;
+    max-width: 600px;
+    margin-bottom: 20px;
+    background: rgba(0,0,0,0.55);
+    padding: 12px 25px;
+    border-radius: 12px;
+    border: 2px solid rgba(255,255,255,0.3);
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Botón de inicio */
+#startBtn {
+    padding: 20px 40px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    background: #ffcc00;
+    color: black;
+    box-shadow: 0 0 10px rgba(0,0,0,0.4);
+    transition: 0.2s;
+}
+
+#startBtn:hover {
+    background: #ffe066;
+    transform: scale(1.05);
+}

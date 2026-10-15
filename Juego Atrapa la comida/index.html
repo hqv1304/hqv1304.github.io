@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Atrapar Comida</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE INICIO -->
+    <div id="startScreen">
+        <h1>ATRAPA LA COMIDA</h1>
+
+        <p><b>Controles:</b><br>
+            Usa las flechas para moverte.<br>
+            Presiona ESPACIO para pausar.</p>
+
+        <p><b>Objetivo del juego:</b><br>
+            Atrapa comida para crecer y subir de nivel.<br>
+            Hay 6 niveles y cada uno requiere 30 comidas.<br>
+            Si pierdes 5 comidas, bajas de nivel.</p>
+
+        <button id="startBtn">Comenzar</button>
+    </div>
+
+    <!-- CANVAS -->
+    <canvas id="canvas" width="900" height="600"></canvas>
+
+    <!-- SPRITES DEL PERSONAJE (ocultos) -->
+    <img id="spriteIzquierda" src="img/personaje5.png" style="display:none;">
+    <img id="spriteFrente" src="img/personaje2.png" style="display:none;">
+    <img id="spriteDerecha" src="img/personaje3.png" style="display:none;">
+
+    <!-- IMÁGENES DE LA COMIDA (ocultas) -->
+    <img id="hotdog" src="img/hotdog.png" style="display:none;">
+    <img id="coke" src="img/coke.png" style="display:none;">
+    <img id="galleta" src="img/galleta.png" style="display:none;">
+    <img id="pizza" src="img/pizza.png" style="display:none;">
+    <img id="burger" src="img/burger.png" style="display:none;">
+    <img id="alerta" src="img/alerta.png" style="display:none;">
+
+    <!-- JAVASCRIPT EXTERNO -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
